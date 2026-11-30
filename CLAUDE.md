@@ -85,6 +85,10 @@ cp ~/new_cv.pdf files/CV_Nie.pdf
 git add files/CV_Nie.pdf && git commit -m "Update CV"
 ```
 
+Dropping Overleaf's download in as `files/Nie.pdf` also works: the hook renames it to
+`files/CV_Nie.pdf` (the public URL) before rendering. Stage the old file's deletion too,
+e.g. `git add --all files/`.
+
 The hook needs `git config core.hooksPath .githooks` once per machine. Bypass with
 `git commit --no-verify`.
 

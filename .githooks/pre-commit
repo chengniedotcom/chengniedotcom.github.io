@@ -1,5 +1,7 @@
 #!/bin/sh
 # Re-render images/cv/*.png whenever files/CV_Nie.pdf is part of this commit.
+# files/Nie.pdf (Overleaf's download name) is accepted too: it is renamed to
+# files/CV_Nie.pdf so the public /files/CV_Nie.pdf link keeps working.
 #
 # Enable once per machine:   git config core.hooksPath .githooks
 # Skip for one commit:       git commit --no-verify
@@ -7,6 +9,12 @@
 set -e
 
 PDF="files/CV_Nie.pdf"
+ALT_PDF="files/Nie.pdf"
+
+if git diff --cached --name-only --diff-filter=ACMR | grep -qx "$ALT_PDF"; then
+  echo "[pre-commit] $ALT_PDF staged, renaming it to $PDF..."
+  git mv -f "$ALT_PDF" "$PDF"
+fi
 
 # Only act when the CV PDF is actually staged (added, copied, modified, renamed).
 if ! git diff --cached --name-only --diff-filter=ACMR | grep -qx "$PDF"; then
