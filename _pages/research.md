@@ -10,7 +10,7 @@ author_profile: true
 
 7\. Meng J, Li H, Nie C, Zhang C (2026). [Crime Dynamics of Home-Sharing: Disentangling Temporal Effects and Policy Interventions.](https://doi.org/10.1016/j.dss.2026.114701) _Decision Support Systems_, (208), p. 114701.
 
-6\. Fang B, Nie C, Zheng Z (Eric) (2026). Does Blockchain Prevent Speculation? Evidence from an NFT Platform. _Journal of the Association for Information Systems_.
+6\. Fang B, Nie C, Zheng Z (Eric) (2026). [Speculation and Its Consequences on Blockchain NFT Platforms.](https://doi.org/10.17705/1jais.00999) _Journal of the Association for Information Systems_, (27:6), 1541–1573.
 
 5\. Zhu T, Nie C, Jiang Z, Hu X (2024). [When Do Consumers Buy during Online Promotions? A Theoretical and Empirical Investigation.](https://doi.org/10.1016/j.dss.2024.114233) _Decision Support Systems_, (182), p. 114233.
 

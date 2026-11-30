@@ -20,6 +20,31 @@ from bs4 import BeautifulSoup
 # PASTE YOUR GOODREADS WIDGET HTML HERE
 # =============================================================================
 html = r'''
+      <style type="text/css" media="screen">
+        .gr_grid_container {
+          /* customize grid container div here. eg: width: 500px; */
+        }
+
+        .gr_grid_book_container {
+          /* customize book cover container div here */
+          float: left;
+          width: 39px;
+          height: 60px;
+          padding: 0px 0px;
+          overflow: hidden;
+        }
+      </style>
+      <div id="gr_grid_widget_1796063655">
+        <!-- Show static html as a placeholder in case js is not enabled - javascript include will override this if things work -->
+            <h2>
+      <a style="text-decoration: none;" rel="nofollow" href="https://www.goodreads.com/review/list/52165206-cheng-nie?shelf=read&utm_medium=api&utm_source=grid_widget">Cheng's bookshelf: read</a>
+    </h2>
+  <div class="gr_grid_container">
+    <div class="gr_grid_book_container"><a title="我的阿勒泰" rel="nofollow" href="https://www.goodreads.com/book/show/28634773"><img alt="我的阿勒泰" border="0" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1501737321l/28634773._SX50_.jpg" /></a></div>
+    <div class="gr_grid_book_container"><a title="Building a Second Brain: A Proven Method to Organize Your Digital Life and Unlock Your Creative Potential" rel="nofollow" href="https://www.goodreads.com/book/show/59616977-building-a-second-brain"><img alt="Building a Second Brain: A Proven Method to Organize Your Digital Life and Unlock Your Creative Potential" border="0" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1652891488l/59616977._SY75_.jpg" /></a></div>
+    <div class="gr_grid_book_container"><a title="法治的细节" rel="nofollow" href="https://www.goodreads.com/book/show/59719801"><img alt="法治的细节" border="0" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1638157471l/59719801._SX50_.jpg" /></a></div>
+    <div class="gr_grid_book_container"><a title="稻草人手记" rel="nofollow" href="https://www.goodreads.com/book/show/34390505"><img alt="稻草人手记" border="0" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1487995444l/34390505._SX50_.jpg" /></a></div>
+    <div class="gr_grid_book_container"><a title="人生的智慧 (西方百年学术经典) (Chinese Edition)" rel="nofollow" href="https://www.goodreads.com/book/show/33555756"><img alt="人生的智慧 (西方百年学术经典)" border="0" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1482562149l/33555756._SX50_.jpg" /></a></div>
     <div class="gr_grid_book_container"><a title="遥远的向日葵地" rel="nofollow" href="https://www.goodreads.com/book/show/38208028"><img alt="遥远的向日葵地" border="0" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1516957136l/38208028._SX50_.jpg" /></a></div>
     <div class="gr_grid_book_container"><a title="Fresh Off the Boat" rel="nofollow" href="https://www.goodreads.com/book/show/15792558-fresh-off-the-boat"><img alt="Fresh Off the Boat" border="0" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1349367756l/15792558._SY75_.jpg" /></a></div>
     <div class="gr_grid_book_container"><a title="棋王·树王·孩子王" rel="nofollow" href="https://www.goodreads.com/book/show/51635116"><img alt="棋王·树王·孩子王" border="0" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1582517645l/51635116._SY75_.jpg" /></a></div>
@@ -29,6 +54,19 @@ html = r'''
     <div class="gr_grid_book_container"><a title="The Blank Slate: The Modern Denial of Human Nature" rel="nofollow" href="https://www.goodreads.com/book/show/5752.The_Blank_Slate"><img alt="The Blank Slate: The Modern Denial of Human Nature" border="0" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1386925462l/5752._SY75_.jpg" /></a></div>
     <div class="gr_grid_book_container"><a title="Beyond Training: Mastering Endurance, Health & Life" rel="nofollow" href="https://www.goodreads.com/book/show/18596602-beyond-training"><img alt="Beyond Training: Mastering Endurance, Health & Life" border="0" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1386921141l/18596602._SY75_.jpg" /></a></div>
     <div class="gr_grid_book_container"><a title="撒哈拉的故事" rel="nofollow" href="https://www.goodreads.com/book/show/1207884._"><img alt="撒哈拉的故事" border="0" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1336307076l/1207884._SX50_.jpg" /></a></div>
+    <div class="gr_grid_book_container"><a title="How to American: An Immigrant's Guide to Disappointing Your Parents" rel="nofollow" href="https://www.goodreads.com/book/show/35959613-how-to-american"><img alt="How to American: An Immigrant's Guide to Disappointing Your Parents" border="0" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1517784874l/35959613._SY75_.jpg" /></a></div>
+    <div class="gr_grid_book_container"><a title="人生不怕从头再来" rel="nofollow" href="https://www.goodreads.com/book/show/28819122"><img alt="人生不怕从头再来" border="0" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1454304086l/28819122._SY75_.jpg" /></a></div>
+    <div class="gr_grid_book_container"><a title="Making a Scene" rel="nofollow" href="https://www.goodreads.com/book/show/60604383-making-a-scene"><img alt="Making a Scene" border="0" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1657848792l/60604383._SY75_.jpg" /></a></div>
+    <div class="gr_grid_book_container"><a title="Dear Girls: Intimate Tales, Untold Secrets, & Advice for Living Your Best Life" rel="nofollow" href="https://www.goodreads.com/book/show/44600621-dear-girls"><img alt="Dear Girls: Intimate Tales, Untold Secrets, & Advice for Living Your Best Life" border="0" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1553635552l/44600621._SY75_.jpg" /></a></div>
+    <div class="gr_grid_book_container"><a title="Free Will" rel="nofollow" href="https://www.goodreads.com/book/show/13259270-free-will"><img alt="Free Will" border="0" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1532072045l/13259270._SX50_.jpg" /></a></div>
+    <div class="gr_grid_book_container"><a title="The Right to Oblivion: Privacy and the Good Life" rel="nofollow" href="https://www.goodreads.com/book/show/239615457-the-right-to-oblivion"><img alt="The Right to Oblivion: Privacy and the Good Life" border="0" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1754109368l/239615457._SY75_.jpg" /></a></div>
+    <br style="clear: both"/><br/><a class="gr_grid_branding" style="font-size: .9em; color: #382110; text-decoration: none; float: right; clear: both" rel="nofollow" href="https://www.goodreads.com/user/show/52165206-cheng-nie">Cheng Nie's favorite books »</a>
+  <noscript><br/>Share <a rel="nofollow" href="/">book reviews</a> and ratings with Cheng, and even join a <a rel="nofollow" href="/group">book club</a> on Goodreads.</noscript>
+  </div>
+
+      </div>
+      <script src="https://www.goodreads.com/review/grid_widget/52165206.Cheng's%20bookshelf:%20read?cover_size=small&hide_link=&hide_title=&num_books=20&order=d&shelf=read&sort=date_read&widget_id=1796063655" type="text/javascript" charset="utf-8"></script>
+
 '''
 # =============================================================================
 
@@ -71,7 +109,8 @@ def parse_and_format_html(html, existing_slugs):
     new_books = []
     skipped_books = []
 
-    for a_tag in soup.find_all('a'):
+    # Only book links: the full widget embed also has header, branding and noscript links
+    for a_tag in soup.select('div.gr_grid_book_container > a'):
         title_original = a_tag.get('title', '')
         slug = get_slug_from_title(title_original)
 

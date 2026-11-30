@@ -1,10 +1,19 @@
+2026_11_30
+==========
+Research
+- JAIS NFT paper published as "Speculation and Its Consequences on Blockchain NFT Platforms", (27:6), 1541–1573; research page + CV updated
+
+/notes/building-a-second-brain
+/notes/我的阿勒泰
+/notes/法治的细节
+/notes/稻草人手记
+/notes/人生的智慧
+/notes/100个人生遗愿 (not on Goodreads widget yet; local Douban cover)
+- notes_add_text_filters.py accepts the full Goodreads widget embed
 2026_11_07
 ==========
 /shot-ready and /cn/shot-ready (Shot Ready by Stephen Curry, book review EN + CN)
 /undisputed-truth and /cn/undisputed-truth (Undisputed Truth by Mike Tyson, book review EN + CN)
-/notes/稻草人手记
-/notes/人生的智慧
-/notes/100个人生遗愿
 - Sidebar: author avatar stays square and fills the column (capped at 175px)
 
 2026_11_04

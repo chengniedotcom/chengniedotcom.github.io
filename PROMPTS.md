@@ -1,3 +1,10 @@
+2026_11_30
+----------
+
+> Can you update my research at all places including CV in overleaf based on
+  https://aisel.aisnet.org/jais/vol27/iss6/2/
+
+> https://book.douban.com/subject/38416948/ has the book but not in goodreads. How can I 1) make sure goodreads has this book and track; 2) create notes like other books that are in goodreads?
 2026_11_04
 ----------
 > Are there errors that you can correct before update and push the changes to main? Ask me before you make changes and push. 
