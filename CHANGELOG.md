@@ -1,3 +1,18 @@
+2027_01_01
+==========
+/review2026 and /cn/review2026 (2026 annual review EN + CN)
+Research
+- ISR paper (Oblivious Quality Competition) submitted for the 3rd round review on Dec 22, 2026
+Teaching
+- Fall 2026 evaluations marked as pending
+
+/notes/chasing-hope
+/notes/the-better-angels-of-our-nature
+
+2026_12_30
+==========
+/running10 and /cn/running10 (10 years of running, EN + CN)
+
 2026_11_30
 ==========
 Research

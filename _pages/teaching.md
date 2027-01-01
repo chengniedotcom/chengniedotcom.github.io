@@ -17,8 +17,8 @@ author_profile: true
 
 | Course Number and Title | Semester | Enrollment | Response Rate(%) | Class GPA | Instructor Rating |
 |-------------------------|----------|------------|------------------|-----------|-------------------|
-| MIS 6300: Empirical Research in MIS | Fall 2026 | 5 | in-progress |  |  |
-| MIS 5360: Business Analytics Foundation - Section 2 | Fall 2026 | 24 | in-progress |  |  |
+| MIS 6300: Empirical Research in MIS | Fall 2026 | 5 | pending |  |  |
+| MIS 5360: Business Analytics Foundation - Section 2 | Fall 2026 | 24 | pending |  |  |
 | MIS 5360: Business Analytics Foundation - Section 2 | Spring 2026 | 7 | 100 | 3.86 | 5.00 |
 | MIS 5360: Business Analytics Foundation - Section 1 | Spring 2026 | 11 | 82 | 3.92 | 5.00 |
 | MIS 5360: Business Analytics Foundation - Section 2 | Fall 2025 | 23 | 77 | 3.87 | 4.88 |

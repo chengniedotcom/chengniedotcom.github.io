@@ -31,7 +31,7 @@ author_profile: true
 
 # Journal Papers Under Review
 
-- Yang M, Ji Y, Mookerjee V, Nie C. Oblivious Quality Competition: Model and Evidence. Revising for the 3rd round review at _Information Systems Research_
+- Yang M, Ji Y, Mookerjee V, Nie C. Oblivious Quality Competition: Model and Evidence. Submitted for the 3rd round review at _Information Systems Research_ on December 22, 2026
 
 
 # Work in Progress
