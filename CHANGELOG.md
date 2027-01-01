@@ -5,6 +5,8 @@ Research
 - ISR paper (Oblivious Quality Competition) submitted for the 3rd round review on Dec 22, 2026
 Teaching
 - Fall 2026 evaluations marked as pending
+CV
+- CV updated with the same ISR status and pending evaluations (Overleaf and site)
 
 /notes/chasing-hope
 /notes/the-better-angels-of-our-nature
