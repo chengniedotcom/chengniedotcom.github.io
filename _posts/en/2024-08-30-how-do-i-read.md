@@ -1,6 +1,7 @@
 ---
 # layout: post
 title: How Do I Read?
+excerpt: "My reading goal went from 12 books in 2016 to 52 in 2024. Here is how: audiobooks while running and driving, notes, and 2 lists."
 date: 2024-08-30
 permalink: /how-do-i-read/
 lang: en

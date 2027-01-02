@@ -1,6 +1,7 @@
 ---
 # layout: post
 title: Playing a Chinese song in Piano
+excerpt: "A Chinese song I play on the piano: The Moon Represents My Heart (月亮代表我的心). Bon Jovi has a cover of it in Chinese too."
 date: 2023-03-03
 permalink: /moon-heart/
 lang: en

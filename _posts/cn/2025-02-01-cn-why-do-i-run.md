@@ -1,5 +1,6 @@
 ---
 title: 我为什么要跑步？
+excerpt: "为了多巴胺和健康。跑步教会了我计划、坚持和耐心。最后回答了6个常见问题，比如跑步伤不伤膝盖。"
 date: 2025-02-01
 permalink: /cn-why-do-i-run/
 lang: cn

@@ -1,5 +1,6 @@
 ---
 title: "Undisputed Truth by Mike Tyson"
+excerpt: "My review of Undisputed Truth by Mike Tyson: a raw memoir about hitting rock bottom and coming back. I loved it, but read it skeptically."
 date: 2026-07-20
 permalink: /undisputed-truth/
 lang: en

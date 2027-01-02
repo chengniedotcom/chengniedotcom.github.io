@@ -1,5 +1,6 @@
 ---
 title: "My 2017: From 5K to Marathon"
+excerpt: "In 2017, I ran at least 5K every day. On the last day of the year, I finished my first marathon in 3:17:02."
 date: 2018-01-07
 permalink: /5k-to-marathon/
 lang: en

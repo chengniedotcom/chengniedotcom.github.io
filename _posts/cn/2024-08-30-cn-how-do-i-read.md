@@ -1,5 +1,6 @@
 ---
 title: 我如何阅读
+excerpt: "我的年度阅读目标从2016年的12本加到了2024年的52本。靠的是听有声书、记笔记，还有两个书单。"
 date: 2024-08-30
 permalink: /cn/how-do-i-read/
 lang: cn

@@ -7,6 +7,10 @@ Teaching
 - Fall 2026 evaluations marked as pending
 CV
 - CV updated with the same ISR status and pending evaluations (Overleaf and site)
+Blog
+- One-line excerpt added to all 43 posts, used for search results and link previews
+- Meta description tag added to every page (_includes/seo.html)
+- Leftover TODO line removed from /letter2003
 
 /notes/chasing-hope
 /notes/the-better-angels-of-our-nature

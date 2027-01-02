@@ -1,6 +1,7 @@
 ---
 # layout: post
 title: Why Do I Run?
+excerpt: "I run for the dopamine and the health benefits. Running taught me plan, persistence, and patience. I also answer 6 common questions."
 date: 2025-02-01
 permalink: /why-do-i-run/
 lang: en

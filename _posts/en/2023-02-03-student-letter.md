@@ -1,6 +1,7 @@
 ---
 # layout: post
 title: For Students
+excerpt: "How to ask me for a recommendation letter: give me at least 1 month, send me your materials, and let me know how it goes."
 date: 2023-02-03
 permalink: /student-letter/
 lang: en

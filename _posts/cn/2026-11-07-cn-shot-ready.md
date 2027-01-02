@@ -1,5 +1,6 @@
 ---
 title: "《一投制胜：库里自述》"
+excerpt: "库里自述读后感，10分满分。不懂篮球也能读：设定目标、努力、谦逊，还有在工作中找到快乐。"
 date: 2026-11-07
 permalink: /cn/shot-ready/
 lang: cn

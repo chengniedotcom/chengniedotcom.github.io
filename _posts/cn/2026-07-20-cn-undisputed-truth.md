@@ -1,5 +1,6 @@
 ---
 title: "《永不后退：迈克·泰森唯一自传》"
+excerpt: "泰森自传读后感：一个跌入谷底再站起来的故事。书很生猛，我读得很过瘾，但是要带着怀疑去读。"
 date: 2026-07-20
 permalink: /cn/undisputed-truth/
 lang: cn

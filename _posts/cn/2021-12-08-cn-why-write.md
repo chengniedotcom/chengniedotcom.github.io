@@ -1,5 +1,6 @@
 ---
 title: 读者你好
+excerpt: "为什么要写作？写作可以帮我思考，可以给孩子留下一些记录，也可以让我写得更好。"
 date: 2021-12-08
 permalink: /cn/why-write/
 lang: cn

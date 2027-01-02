@@ -1,5 +1,6 @@
 ---
 title: "Shot Ready by Stephen Curry"
+excerpt: "My review of Shot Ready by Stephen Curry: set goals, work hard, stay humble, and find joy in your work. You don't need to know basketball."
 date: 2026-11-07
 permalink: /shot-ready/
 lang: en
