@@ -12,6 +12,8 @@ Blog
 - Meta description tag added to every page (_includes/seo.html)
 - Leftover TODO line removed from /letter2003
 - Alt text added to 54 images in 5 posts (jiangnan2024 and letter2003 EN + CN, boston2023)
+Homepage
+- Recent Posts list added (latest 5 English posts, updates automatically, links to /blog/ and /cn/blog/)
 
 /notes/chasing-hope
 /notes/the-better-angels-of-our-nature

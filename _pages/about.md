@@ -14,6 +14,17 @@ I am an Associate Professor in the department of Information Systems and Busines
 
 In my spare time, I enjoy reading books and running marathons. My fastest time in a full marathon is [2:36:29](https://results.chicagomarathon.com/2026/?content=detail&fpid=search&pid=search&idp=2EFG96382D4DCA&lang=EN_CAP&event=MAR&event_main_group=runner&search%5Bname%5D=nie&search%5Bfirstname%5D=cheng&search_event=MAR) in the [2026 Chicago Marathon](/chicago2026/). [See a map of all the places I've run a Marathon!](/marathon).
 
+# Recent Posts
+
+---
+
+{% assign recent_posts = site.posts | where: "lang", "en" %}
+{% for post in recent_posts limit: 5 -%}
+- {{ post.date | date: "%Y-%m-%d" }} [{{ post.title }}]({{ post.url }})
+{% endfor %}
+
+[All posts](/blog/) · [中文博客](/cn/blog/)
+
 
 <div style="background-color: #f0f0f0; padding: 0px; border-radius: 5px;" markdown="1">
 
