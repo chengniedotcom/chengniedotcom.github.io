@@ -11,6 +11,7 @@ Blog
 - One-line excerpt added to all 43 posts, used for search results and link previews
 - Meta description tag added to every page (_includes/seo.html)
 - Leftover TODO line removed from /letter2003
+- Alt text added to 54 images in 5 posts (jiangnan2024 and letter2003 EN + CN, boston2023)
 
 /notes/chasing-hope
 /notes/the-better-angels-of-our-nature
